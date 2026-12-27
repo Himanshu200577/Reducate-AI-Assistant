@@ -39,6 +39,3 @@ streamlit run app.py
 
 ## Project Status
 First working version successfully implemented. Further improvements will include semantic search, document chunking, source page citations, and answer evaluation.
-
-## Internship Assignment
-Developed as part of the Reducate.ai AI Internship Assignment.
